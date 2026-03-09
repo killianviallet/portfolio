@@ -1,0 +1,53 @@
+<html>
+	<head>
+		<title>Présentation</title>
+		<link  href="./Portfolio.css" rel="stylesheet" />
+		<meta http-equiv="Content-Type" content="text/html; charset= UTF-8">
+	</head>
+	<body>
+		<nav>	
+			<button onclick="history.back()">Retour</button>
+			<a href="./accueil.html">Accueil</a>
+			<a class="active" href="./moi.html">Qui suis-je ?</a>
+			<a href="./BTS SIO.html">BTS SIO</a>
+			<a href="./Experiences.html">Expériences</a>
+			<a href="./compétences.html">Compétences</a>
+			<a href="./veille technologique.html">Veille technologique</a>
+		</nav>
+		<section>
+			<div class="p1">
+				<h1>Présentation</h1>
+				<img src="moi.PNG" class="baie1">
+				<p>Je m'appelle Killian Viallet, j'ai 19 ans et je suis né le 12 Août 2006 à Marseille dans le 13ème arrondissement.</p>
+				<h1>Scolarité</h1>
+				<p>- Henri Margalhan(14ᵉ arrondissement): maternelle, primaire, collège et brevet.</p>
+				<p>- Lycée Denis Diderot(13ᵉ arrondissement): Seconde, Première (spécialités Mathématiques, Physique, NSI), Terminale (baccalauréat spécialités Mathématiques et NSI).</p>
+				<p>- Actuellement au Lycée Charles Péguy en deuxième année de BTS SIO.</p>
+				<h1>Pourquoi l'option SLAM ?</h1>
+				<p>J'ai choisi l'option SLAM car j'aime particulièrement le développement informatique, notamment la création 
+					d'applications et de sites web. Au lycée, j'ai découvert les bases de données et le langage SQL, 
+					ce qui m'a donné envie d'approfondir mes connaissances dans ce domaine.
+					</p>
+
+				<p>Tout cela me permet donc de développer mes compétences en programmation, en bases de données et en conception d'applications web.</p>
+
+					<img src="slam.png" class="baie1">
+				<h1>Loisirs</h1>
+				<p>Dans la vie, j'aime les jeux vidéo, et au niveau sportif je pratique la boxe française depuis 4 ans.
+				</p>
+				<h1>CV</h1>
+				<p>vous pouvez télécharger mon CV ci-joint: <button id="cvBouton">CV</button></p>
+			</div>
+			<script>
+				document.getElementById("cvBouton").addEventListener("click", function() {
+					
+					const pdfPath = "CV KILLIAN VIALLET.pdf";
+					window.open(pdfPath, "_blank");
+				});
+			</script>
+		</section>
+		<footer>
+			<p>contact: killian.viallet@charlespeguymarseille.com</p>
+		</footer>
+	</body>
+</html>
